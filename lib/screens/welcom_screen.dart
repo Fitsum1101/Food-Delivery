@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:food_delivery/screens/boarding_screen.dart';
-import 'package:food_delivery/widgets/custom_save_area.dart';
+import 'package:food_delivery/widgets/custom_safe_area.dart';
 
 class WelcomScreen extends StatelessWidget {
   const WelcomScreen({super.key});
@@ -9,7 +9,7 @@ class WelcomScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: CustomSafeArea(
-        screens: Padding(
+        screen: Padding(
           padding: const EdgeInsets.fromLTRB(16, 35, 16, 0),
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -45,7 +45,6 @@ class WelcomScreen extends StatelessWidget {
 
               Text(
                 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.",
-                textAlign: TextAlign.center,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(color: Colors.white, fontSize: 15),
@@ -72,11 +71,7 @@ class WelcomScreen extends StatelessWidget {
                     child: Text("Log In", style: TextStyle(fontSize: 18)),
                   ),
                   OutlinedButton(
-                    onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(builder: (ctx) => BoardingScreen()),
-                      );
-                    },
+                    onPressed: () {},
                     style: OutlinedButton.styleFrom(
                       backgroundColor: Colors.amber[200],
                       foregroundColor: const Color.fromARGB(255, 241, 72, 39),
